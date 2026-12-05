@@ -5,3 +5,20 @@ touch newFile.txt      //create a new file
 cat file.txt      //display file contents
 
 git remote add <remote-name> <remote-url>: Connects the local repository to a remote one.
+
+
+Troubleshoot while setup github Enterprise: 
+when $ git clone <url> get an error:
+fatal: unable to access '<url>': SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)
+solution:
+$ git config --global http.sslBackend schannel
+then clone again and get another error:
+info: please complete authentication in your browser...
+remote: The '<organisation-name>' organisation has enabled or enforced SAML SSO.
+remote: To access this repository, you must re-authorize the Oauth Application 'Git Credential Manager'.
+fatal: unable to access '<url>': The requested URL returned error: 403
+solution:
+$ gh.exe auth login
+https://stackoverflow.com/questions/70601439/organization-has-enabled-or-enforced-saml-sso-to-access-remote-this-repositor
+
+
