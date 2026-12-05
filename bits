@@ -7,7 +7,7 @@ cat file.txt      //display file contents
 git remote add <remote-name> <remote-url>: Connects the local repository to a remote one.
 
 
-Troubleshoot while setup github Enterprise: 
+Troubleshoot while setup: 
 when $ git clone <url> get an error:
 fatal: unable to access '<url>': SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)
 solution:
